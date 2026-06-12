@@ -1,0 +1,7 @@
+{
+	"name": "Seneschal",
+	"description": "Monero & Zcash payment watching for agents — view-key webhooks, historical scans and live chain facts — plus DeFi liquidation and Ethereum builder data. Pay per call in USDC on Base, no API keys.",
+	"url": "https://seneschal.space",
+	"category": "services-endpoints",
+	"logo": "/logos/seneschal.png"
+}
